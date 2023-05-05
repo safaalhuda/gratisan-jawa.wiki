@@ -1,0 +1,11 @@
+GET /cdn-cgi/trace HTTP/1.1[crlf]Host: skul.id[crlf][crlf]CF-RAY / HTTP/1.1[crlf]Host: [host][crlf]Upgrade: Websocket[crlf]Connection: Keep-Alive[crlf]User-Agent: [ua][crlf]Upgrade: websocket[crlf][crlf]     
+PROXY: 104.16.85.20:80
+
+GET /cdn-cgi/trace HTTP/1.1[crlf]Host: embed.tawk.to[crlf][crlf]CF-RAY / HTTP/1.1[crlf]Host: [host][crlf]Upgrade: websocket[crlf]Connection: Keep-Alive[crlf]Upgrade: websocket[crlf][crlf]
+PROXY: 172.67.38.66:80
+
+POST wss://skul.id/ HTTP/1.1[crlf]Host: [host][crlf]Upgrade: Websocket[crlf]User-Agent: Mozilla/5.0 (Android; Mobile; rv:35.0) Gecko/35.0 Firefox/35.0[crlf][crlf] 
+Proxy : 104.16.85.20:80 
+
+GET /cdn-cgi/trace HTTP/1.1[crlf]Host: loop.co.id[crlf][crlf]CF-RAY / HTTP/1.1[crlf]Host: [host][crlf]Upgrade: Websocket[crlf]Connection: Keep-Alive[crlf]User-Agent: [ua][crlf]Upgrade: websocket[crlf][crlf]
+PROXY: 104.17.79.107:80
